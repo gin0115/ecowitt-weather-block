@@ -36,20 +36,8 @@ return array(
 			->files()
 			->ignoreVCS( true )
 			->in( $plugin_dir )
-			->exclude(
-				array(
-					'vendor',
-					'node_modules',
-					'tests',
-					'build',
-					'build-tools',
-					'wordpress',
-					'phpstan-stubs',
-					'coverage-report',
-					'block/src',
-					'assets/src',
-				)
-			)
+			// Anchored to the plugin root, so block/build and assets/build are kept.
+			->notPath( '#^(vendor|node_modules|tests|build|build-tools|wordpress|phpstan-stubs|coverage-report|block/src|assets/src)/#' )
 			->notName(
 				array(
 					'composer.lock',
