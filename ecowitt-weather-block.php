@@ -12,7 +12,7 @@
  * @wordpress-plugin
  * Plugin Name:             PinkCrab - Ecowitt Weather Block
  * Description:             A simple block to display weather data from an Ecowitt weather station.
- * Version:                 1.0.0-RC1
+ * Version:                 1.0.0-RC3
  * Requires at least:       6.1
  * Requires PHP:            8.1
  * Author:                  Glynn Quelch<glynn.quelch@gmail.com>
